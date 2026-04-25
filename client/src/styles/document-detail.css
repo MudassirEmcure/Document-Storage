@@ -1,0 +1,23 @@
+.detail-meta .meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.25rem 2rem;
+  padding: 1.5rem;
+}
+
+.meta-item { display: flex; flex-direction: column; gap: 0.25rem; }
+.meta-full { grid-column: 1 / -1; }
+
+.meta-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--gray-400);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.meta-value {
+  font-size: 0.9rem;
+  color: var(--gray-800);
+  font-weight: 500;
+}
